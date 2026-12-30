@@ -1,0 +1,39 @@
+PASS  tb_alu                       ALU-01 ALU-02 ALU-03 ALU-04 ALU-05 ALU-06
+PASS  tb_branch_unit               BR-01
+PASS  tb_control_unit              DEC-01 DEC-02 DEC-03 DEC-04 DEC-05
+PASS  tb_data_memory               BM-01 BM-02
+PASS  tb_dcache                    DC-01 DC-02 DC-03 DC-04 DC-05 DC-06 CACHE-03
+PASS  tb_decode_stage              ID-01
+PASS  tb_divider                   M-04 M-05 M-06 M-07
+PASS  tb_dram_controller_model     BM-03 BM-04 BM-05
+PASS  tb_ex_mem                    PIPE-01c
+PASS  tb_execute_stage             EX-01 EX-02
+PASS  tb_fetch_stage               IF-01
+PASS  tb_forwarding_unit           FWD-01 FWD-02 FWD-03 FWD-04
+PASS  tb_hazard_unit               HZ-01 HZ-02 HZ-03
+PASS  tb_icache                    IC-01 IC-02 IC-03 IC-04 IC-05
+PASS  tb_id_ex                     PIPE-01b
+PASS  tb_if_id                     PIPE-01a
+PASS  tb_immediate_gen             IMM-01 IMM-02 IMM-03 IMM-04
+PASS  tb_instruction_memory        IM-01 IM-02
+PASS  tb_load_store_unit           MEM-01 MEM-02 MEM-03 MEM-04 MEM-05
+PASS  tb_load_use_detector         LU-01 LU-02
+PASS  tb_mem_wb                    PIPE-01d
+PASS  tb_multiplier                M-01 M-02 M-03
+PASS  tb_pipeline_control          LL-01 LL-02
+PASS  tb_program_counter           PC-01 PC-02
+PASS  tb_register_file             RF-01 RF-02 RF-03 RF-04
+PASS  tb_retire_monitor            RT-01
+PASS  tb_rv32im_core               SYS-01 SYS-03 SYS-04 SYS-06
+PASS  tb_target_adder              BR-02
+PASS  tb_writeback_stage           WB-01 WB-02 WB-03
+PASS  tb_memory_subsystem          SYS-02 SYS-07
+PASS  assembler                    SYS-05
+PASS  baseline/01_arithmetic.s     13 instructions in 41 cycles, CPI = 3.15 (caches start empty)
+PASS  hazards/01_loop_sum.s        37 instructions in 81 cycles, CPI = 2.19 (caches start empty)
+PASS  hazards/02_muldiv.s          9 instructions in 124 cycles, CPI = 13.78 (caches start empty)
+PASS  hazards/03_bytes.s           10 instructions in 35 cycles, CPI = 3.50 (caches start empty)
+PASS  hazards/04_fibonacci.s       152 instructions in 259 cycles, CPI = 1.70 (caches start empty)
+PASS  hazards/demo.s               9 instructions in 39 cycles, CPI = 4.33 (caches start empty)
+
+37 of 37 passed

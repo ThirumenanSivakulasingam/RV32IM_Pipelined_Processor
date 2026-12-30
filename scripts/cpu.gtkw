@@ -1,0 +1,60 @@
+[timestart] 0
+[size] 1600 950
+[pos] -1 -1
+*-15.7 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 200
+[signals_width] 260
+[sst_expanded] 0
+@200
+-Clock
+@28
+tb_cpu.clk
+tb_cpu.rst_n
+@24
+tb_cpu.cycle
+@200
+-Instruction in each stage
+@820
+tb_cpu.stage_IF[55:0]
+tb_cpu.stage_ID[55:0]
+tb_cpu.stage_EX[55:0]
+tb_cpu.stage_MEM[55:0]
+tb_cpu.stage_WB[55:0]
+@200
+-Stalls and flushes
+@28
+tb_cpu.u_core.icache_miss
+tb_cpu.u_core.dcache_miss
+tb_cpu.u_core.load_use_stall
+tb_cpu.u_core.md_busy
+tb_cpu.u_core.pc_src
+tb_cpu.u_core.ifid_flush
+tb_cpu.u_core.idex_flush
+@200
+-Forwarding
+@28
+tb_cpu.u_core.fwdA_sel[1:0]
+tb_cpu.u_core.fwdB_sel[1:0]
+@22
+tb_cpu.u_core.u_execute.opA[31:0]
+tb_cpu.u_core.u_execute.opB[31:0]
+tb_cpu.u_core.ex_result[31:0]
+@200
+-Write-back
+@28
+tb_cpu.u_core.reg_write_wb
+@24
+tb_cpu.u_core.rd_wb[4:0]
+@22
+tb_cpu.u_core.wb_data[31:0]
+@200
+-Registers
+@22
+tb_cpu.x1[31:0]
+tb_cpu.x2[31:0]
+tb_cpu.x3[31:0]
+tb_cpu.x4[31:0]
+tb_cpu.x5[31:0]
+tb_cpu.x6[31:0]
+tb_cpu.x7[31:0]
+tb_cpu.x8[31:0]

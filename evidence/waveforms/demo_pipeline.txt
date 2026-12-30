@@ -1,0 +1,43 @@
+cycle  IF       ID       EX       MEM      WB       notes
+    1  wait     -        -        -        -       
+    2  wait     -        -        -        -       
+    3  wait     -        -        -        -       
+    4  wait     -        -        -        -       
+    5  wait     -        -        -        -       
+    6  wait     -        -        -        -       
+    7  addi     -        -        -        -       
+    8  addi     addi     -        -        -       
+    9  add      addi     addi     -        -       
+   10  sw       add      addi     addi     -        A<-MEM
+   11  wait     sw       add      addi     addi     A<-WB B<-MEM
+   12  wait     -        sw       add      addi     B<-MEM
+   13  wait     -        -        sw       add      D-cache wait
+   14  wait     -        -        sw       add      D-cache wait
+   15  wait     -        -        sw       add      D-cache wait
+   16  wait     -        -        sw       add      D-cache wait
+   17  lw       -        -        sw       add      D-cache wait
+   18  lw       -        -        sw       add      D-cache wait
+   19  lw       -        -        sw       add      D-cache wait
+   20  lw       -        -        sw       add      D-cache wait
+   21  lw       -        -        sw       add     
+   22  add      lw       -        -        sw      
+   23  beq      add      lw       -        -        load-use stall
+   24  beq      add      -        lw       -       
+   25  addi     beq      add      -        lw       A<-WB
+   26  wait     addi     beq      add      -        redirect to 24, 2 flushed A<-MEM B<-MEM
+   27  wait     -        -        beq      add     
+   28  wait     -        -        -        beq     
+   29  wait     -        -        -        -       
+   30  wait     -        -        -        -       
+   31  wait     -        -        -        -       
+   32  mul      -        -        -        -       
+   33  jal      mul      -        -        -       
+   34  nop      jal      mul      -        -        multiply/divide wait
+   35  nop      jal      mul      -        -        multiply/divide wait
+   36  nop      jal      mul      -        -       
+   37  wait     nop      jal      mul      -        redirect to 28, 2 flushed
+   38  jal      -        -        jal      mul     
+   39  nop      jal      -        -        jal     
+   40  wait     nop      jal      -        -        redirect to 28, 2 flushed
+   41  jal      -        -        jal      -       
+   42  nop      jal      -        -        jal     
