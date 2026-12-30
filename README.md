@@ -2,8 +2,6 @@
 
 A 32-bit, five-stage, in-order RISC-V processor (RV32I + M) in Verilog, with L1 instruction and data caches, forwarding, load-use stalls and branch flushing.
 
-Personal repository of Thirumenan S. It grew out of a group project for CO502 Advanced Computer Architecture, University of Peradeniya. The group's own repository is separate.
-
 ![Pipeline](docs/images/architecture.png)
 
 **Read the full report:** [docs/report.md](docs/report.md)
